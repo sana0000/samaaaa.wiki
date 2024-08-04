@@ -1,6 +1,7 @@
-Memorizing the Quran, like other forms of rigorous mental activity, can have positive effects on cognitive abilities and brain function, though it is not necessarily a direct measure of increasing IQ. Here are some potential cognitive benefits:
+[Memorizing the Quran](https://quranblessing.com/courses/quran-memorization-online-course/), like other forms of rigorous mental activity, can have positive effects on cognitive abilities and brain function, though it is not necessarily a direct measure of increasing IQ. Here are some potential cognitive benefits:
 
-### Cognitive Benefits[memorizing the Quran](https://quranblessing.com/courses/quran-memorization-online-course/)1. **Memory Enhancement**: Memorizing large amounts of text improves memory skills and the ability to retain information.
+### Cognitive Benefits
+1. **Memory Enhancement**: Memorizing large amounts of text improves memory skills and the ability to retain information.
 2. **Concentration and Focus**: Regular memorization practice enhances concentration and focus, essential skills for many aspects of life.
 3. **Language Skills**: Learning and reciting the Quran in Arabic can improve language abilities, including vocabulary, grammar, and comprehension.
 4. **Problem-Solving Skills**: The discipline and structure required for memorization can enhance problem-solving and organizational skills.
