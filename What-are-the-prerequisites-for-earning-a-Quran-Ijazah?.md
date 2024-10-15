@@ -1,0 +1,1 @@
+Students need to demonstrate fluency in Tajweed and/or Quran memorization. They must also have studied under a certified teacher. For more information, visit [Quran Ijizah](https://quranblessing.com/courses/quran-ijazah-online-course/).
