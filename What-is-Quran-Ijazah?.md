@@ -1,0 +1,2 @@
+Quran Ijazah is a certification that permits a person to teach and recite the Quran with precision according to the rules of Tajweed. It also signifies that the individual has mastered Quranic recitation under a qualified scholar.
+[Quran Ijazah](https://quranblessing.com/courses/quran-ijazah-online-course/)
