@@ -1,0 +1,1 @@
+Memorization is taught through step-by-step guidance and recitation exercises. [Quran classes for children](https://quranblessing.com/learn-quran-for-kids/) support children in memorizing small verses first, building confidence and gradually advancing their memorization skills.
