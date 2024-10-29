@@ -1,0 +1,1 @@
+Memorizing verses of the Quran improves memory and cognitive skills. [Quran classes for children](https://quranblessing.com/learn-quran-for-kids/) incorporate repetition and recitation exercises that enhance children’s memorization abilities, benefiting them academically as well.
