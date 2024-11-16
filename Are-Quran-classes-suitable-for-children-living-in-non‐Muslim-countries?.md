@@ -1,0 +1,1 @@
+Yes, Quran classes provide a strong connection to Islamic teachings for kids living abroad. [Quran classes for children](https://quranblessing.com/learn-quran-for-kids/) ensure kids maintain their cultural and religious identity while adapting to their surroundings.
