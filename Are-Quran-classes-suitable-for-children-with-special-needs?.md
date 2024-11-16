@@ -1,0 +1,1 @@
+Many Quran classes cater to children with special learning needs by offering personalized support. [Quran classes for children](https://quranblessing.com/learn-quran-for-kids/) create a supportive environment, helping every child learn the Quran at their own pace.
