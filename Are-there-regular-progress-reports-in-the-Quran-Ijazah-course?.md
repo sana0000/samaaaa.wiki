@@ -1,0 +1,1 @@
+Yes, the Quran Ijazah course includes regular progress reports that track the student’s improvement in recitation and Tajweed. These reports help students identify areas for improvement and stay motivated. [Track your progress in the Quran Ijazah Online Course](https://quranblessing.com/courses/quran-ijazah-online-course/).
