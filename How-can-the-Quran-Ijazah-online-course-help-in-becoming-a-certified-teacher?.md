@@ -1,0 +1,1 @@
+The [Quran Ijazah online course](https://quranblessing.com/courses/quran-ijazah-online-course/) equips students with the skills and certification needed to teach the Quran. By mastering Tajweed, recitation, and Quranic transmission, students gain the credibility to pass this sacred knowledge to others confidently.
