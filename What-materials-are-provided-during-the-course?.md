@@ -1,0 +1,1 @@
+Students receive interactive lessons, downloadable resources, and access to practice exercises. Enroll now in [Learn Quran Tajwid](https://quranblessing.com/courses/learning-quran-tajweed-online-course/) to start learning.
