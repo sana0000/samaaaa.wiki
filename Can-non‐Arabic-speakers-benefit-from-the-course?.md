@@ -1,0 +1,1 @@
+Absolutely! The course is designed to help non-Arabic speakers learn Quran recitation with Tajweed, even if they have no prior knowledge of Arabic. Start learning at [Learn Quran Tajwid](https://quranblessing.com/courses/learning-quran-tajweed-online-course/).
