@@ -1,0 +1,1 @@
+The Qirat Course Online is a specialized program that teaches students the art of Quranic recitation in various styles. It is designed to help learners master the ten Qirats—the authentic ways of Quran recitation—with proper pronunciation, intonation, and understanding. Enroll today by visiting [Qirat Course Online](https://quranblessing.com/courses/ten-qirat-online-course/).
