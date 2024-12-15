@@ -1,0 +1,1 @@
+While prior knowledge of Tajweed is beneficial, it is not mandatory. The course covers Tajweed basics for beginners. Learn more at [Qirat Course Online](https://quranblessing.com/courses/ten-qirat-online-course/).
